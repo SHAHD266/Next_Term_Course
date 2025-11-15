@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="student.css">
+  <link rel="icon" type="image/x.icon" href="logo.jpg">
+
+</head>
+<body>
+
+
+
+ <div class="app-container">
+
+  <!-- أيقونة المينيو -->
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <!-- القائمة الجانبية -->
+<nav class="sidebar" id="sidebar">
+
+<div class="sidebar-header">
+  <img src="logo.jpg" alt="College Logo" class="college-logo">
+  <div class="close-btn" onclick="toggleMenu()">✕</div>
+</div>
+
+
+  <ul>
+    <li><a href="performance.html">📈 Performance</a></li>
+    <li><a href="student.html">🎓 Student</a></li>
+    <li><a href="recommended.html">⭐ Recommended</a></li>
+    <li><a href="settings.html">⚙️ Settings</a></li>
+  </ul>
+</nav>
+
+
+
+
+
+
+
+  <div class="container">
+    <!-- Header Section -->
+    <header class="header">
+      <div class="header-left">
+        
+        <img src="img.jpg" alt="Student" class="profile-pic">
+          <div></div>
+          <div></div>
+          <div></div>
+
+        <h1>Student Profile</h1>
+        <p>view of student details <br> and academic performance</p>
+      </div>
+      
+    </header>
+
+    <!-- Main Content -->
+    <section class="main-content">
+      <div class="info-section">
+        <div class="student-card">
+          <img src="img.jpg" class="student-img" alt="Student Photo">
+          <h3>Shahd Abd ElKader</h3>
+          <p class="id">ID : 4151255</p>
+          <h1>3.5</h1>
+          <p class="major">Computer Science</p>
+          <p class="email">Elshrief@university.edu</p>
+        </div>
+
+      <div class="gpa-card">
+        <h3>GPA:</h3>
+        <h4>3.5</h4>
+        <p>301/120</p>
+        <div class="chart">
+          <div class="bar bar1"></div>
+          <div class="bar bar2"></div>
+          <div class="bar bar3"></div>
+          <div class="bar bar4"></div>
+          <div class="bar bar5"></div>
+        </div>
+        <div class="labels">
+          <span>sem1</span>
+          <span>sem2</span>
+          <span>sem3</span>
+          <span>sem4</span>
+          <span>sem5</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Info boxes -->
+          <div class="info-boxes">
+            <div class="info blue">
+        <span>✅</span>
+        <p>110/120</p>
+      </div>
+      <div class="info blue">
+        <span>📍</span>
+        <p>Fall 2025</p>
+      </div>
+      <div class="info blue">
+        <span>🔔</span>
+        <p>Attendance:<br> Fall 2025</p>
+      </div>
+
+    </section>
+
+</div>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+
+</script>
+</body>
+</html>

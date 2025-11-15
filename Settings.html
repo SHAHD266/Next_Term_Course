@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings</title>
+  <link rel="stylesheet" href="settings.css">
+  <link rel="icon" type="image/x.icon" href="logo.jpg">
+
+</head>
+<body>
+
+
+
+<div class="app-container">
+
+  <!-- أيقونة المينيو -->
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <!-- القائمة الجانبية -->
+  <nav class="sidebar" id="sidebar">
+
+    <div class="sidebar-header">
+  <img src="logo.jpg" alt="College Logo" class="college-logo">
+
+  <div class="close-btn" onclick="toggleMenu()">✕</div>
+</div>
+
+    <div class="close-btn" onclick="toggleMenu()">✕</div>
+    <ul>
+      <li><a href="performance.html">📈 Performance</a></li>
+      <li><a href="student.html">🎓 Student</a></li>
+      <li><a href="recommended.html">⭐ Recommended</a></li>
+      <li><a href="settings.html">⚙️ Settings</a></li>
+    </ul>
+  </nav>
+
+
+
+
+
+
+  <div class="phone-container">
+    <header class="header">
+      <h1>Settings</h1>
+      <p>Update your personal information and <br>dashboard preferences</p>
+    </header>
+
+    <main class="container">
+      <section class="profile-card">
+        <div class="profile-info">
+          <img src="img.jpg" alt="Profile Picture" class="profile-circle">
+          <div class="info">
+            <h2>Shahd Abd ElKader</h2>
+            <p class="email">shahd@gmail.com</p>
+          </div>
+          <button class="save-btn">Save</button>
+        </div>
+
+        <div class="details">
+          <p><strong>Name:</strong> shahd@University.edu</p>
+          <p>Saramied1rule, Academic Supervisor</p>
+        </div>
+      </section>
+
+      <section class="preferences">
+        <h3>Preferences</h3>
+        <p class="semester"><strong>Current Semester:</strong></p>
+
+        <div class="cards-grid">
+          <div class="card purple">
+            <h4>📧 Email</h4>
+            <p>Designed communication options for better collaboration</p>
+          </div>
+          <div class="card yellow">
+            <h4>🔔 Notifications</h4>
+            <p>Customize how you receive updates</p>
+          </div>
+          <div class="card red">
+            <h4>🧩 Profile Features</h4>
+            <p>Manage visibility and personal info</p>
+          </div>
+          <div class="card blue">
+            <h4>📈 Performance</h4>
+            <p>Enable tracking and analytics</p>
+          </div>
+          <div class="card orange">
+            <h4>🧱 Widgets</h4>
+            <p>Dashboard customization tools</p>
+          </div>
+          <div class="card light-yellow">
+            <h4>⚙️ Notification Settings</h4>
+            <p>Control frequency and alert type</p>
+          </div>
+        </div>
+
+        <p class="footer-text">
+          Change your personal settings for <br> communication and notifications.<br>
+          Click below to apply changes.
+        </p>
+
+        <button class="start-btn">Start Card</button>
+      </section>
+    </main>
+  </div>
+
+  <!-- Inline JavaScript -->
+  <script>
+
+
+
+
+    function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+
+
+
+
+    document.querySelector('.save-btn').addEventListener('click', () => {
+      alert('Profile saved successfully!');
+    });
+
+    document.querySelector('.start-btn').addEventListener('click', () => {
+      alert('Changes applied successfully!');
+    });
+  </script>
+</body>
+</html>

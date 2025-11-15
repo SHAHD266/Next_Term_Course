@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Login Page</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/x.icon" href="logo.jpg">
+
+</head>
+<body>
+  <main class="screen">
+    <!-- background decorative shapes are created in CSS -->
+    <section class="card">
+      <!-- logo with dotted circle (SVG placeholder) -->
+      <div class="logo" aria-hidden="true">
+        <img src="logo.jpg" alt="HIMIT Logo" class="logo"> 
+
+
+        <!-- replace inner SVG with <img src="yourlogo.png"> if you have real logo -->
+
+
+
+
+          <!-- dotted circle -->
+          <circle cx="48" cy="36" r="36" fill="none" stroke="#dbefff" stroke-width="3" stroke-dasharray="1 4"/>
+          <!-- inner abstract mark -->
+          <g clip-path="url(#c)" transform="translate(12,4)">
+            <path d="M8 44 C22 26, 42 30, 56 14" stroke="#0a4ea4" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M20 44 C34 30, 50 34, 66 24" stroke="#1f7bd1" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M6 34 C18 28, 40 22, 56 10" stroke="#ff6b6b" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="title">Next-Term Course<br><span>Recommender</span></h1>
+
+      <form class="login-form" action="Academic.html" method="get">
+
+        <label class="input-row">
+          <span class="icon" aria-hidden="true">
+            <!-- user icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#5577b8" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5z"/></svg>
+          </span>
+          <input type="text" placeholder="University ID:" required>
+        </label>
+
+        <label class="input-row">
+          <span class="icon" aria-hidden="true">
+            <!-- lock icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#5577b8" d="M17 8V7a5 5 0 0 0-10 0v1H5v12h14V8h-2zM9 7a3 3 0 0 1 6 0v1H9V7z"/></svg>
+          </span>
+          <input type="password" placeholder="password" required>
+        </label>
+
+        <button class="btn-login" type="submit">Login</button>
+      </form>
+
+      <a class="forgot" href="Forget.html">Forget Password?</a>
+
+      <div class="footer">© 2025 University Smart Systems<br>@Elshrif</div>
+    </section>
+  </main>
+</body>
+</html>

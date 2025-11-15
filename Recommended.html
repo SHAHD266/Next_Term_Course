@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommended Courses</title>
+  <link rel="stylesheet" href="recommended.css">
+  <link rel="icon" type="image/x.icon" href="logo.jpg">
+
+</head>
+<body>
+
+  <div class="app-container">
+
+  <!-- أيقونة المينيو -->
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <!-- القائمة الجانبية -->
+<nav class="sidebar" id="sidebar">
+
+<div class="sidebar-header">
+  <img src="logo.jpg" alt="College Logo" class="college-logo">
+  <div class="close-btn" onclick="toggleMenu()">✕</div>
+</div>
+
+
+  <ul>
+    <li><a href="performance.html">📈 Performance</a></li>
+    <li><a href="student.html">🎓 Student</a></li>
+    <li><a href="recommended.html">⭐ Recommended</a></li>
+    <li><a href="settings.html">⚙️ Settings</a></li>
+  </ul>
+</nav>
+
+
+
+
+  <div class="container">
+    <header>
+      <h2>Recommended Courses<br>for Next Term</h2>
+
+    </header>
+
+    <div class="card">
+      <h3>Course Name • Course Code</h3>
+      <p class="course-title">Data Structures • CS201</p>
+
+      <div class="progress-bar">
+        <div class="progress core"></div>
+        <div class="progress elective"></div>
+      </div>
+
+      <div class="legend">
+        <span><i class="icon">🎯</i> Core course</span>
+        <span><i class="icon">⭐</i> Elective course</span>
+      </div>
+
+      <p class="details">
+        <strong>Location:</strong> Building FB200, Room 4<br>
+        <strong>Instructor:</strong> Dr. Ahmed Hassan
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Course Name • Course Code</h3>
+      <p class="course-title">Software Engineering • SE301</p>
+
+      <div class="progress-bar">
+        <div class="progress core"></div>
+        <div class="progress elective"></div>
+      </div>
+
+      <div class="legend">
+        <span><i class="icon">🎯</i> Core course</span>
+        <span><i class="icon">⭐</i> Elective course</span>
+      </div>
+
+      <p class="details">
+        <strong>Location:</strong> Building FB200, Room 4<br>
+        <strong>Instructor:</strong> Dr. Ahmed Hassan
+      </p>
+    </div>
+
+        <div class="card">
+      <h3>Course Name • Course Code</h3>
+      <p class="course-title">Internet of Things • CS105</p>
+
+      <div class="progress-bar">
+        <div class="progress core"></div>
+        <div class="progress elective"></div>
+      </div>
+
+      <div class="legend">
+        <span><i class="icon">🎯</i> Core course</span>
+        <span><i class="icon">⭐</i> Elective course</span>
+      </div>
+
+      <p class="details">
+        <strong>Location:</strong> Building FB200, Room 4<br>
+        <strong>Instructor:</strong> Dr. Ahmed Hassan
+      </p>
+    </div>
+
+    <div class="buttons">
+      <button class="save-btn">Save Plan</button>
+      <a href="Performance.html" class="edit-btn">Edit Plan</a>
+    </div>
+  </div>
+</body>
+</html>
+
+<script>
+      function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+</script>
